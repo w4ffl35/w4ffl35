@@ -1,5 +1,4 @@
-# 👾 w4ffl35
-## 💻 Indie game developer | AI Engineer | Designer | Founder of Capsize LLC
+# 💻 Indie game developer | AI Engineer | Designer | Founder of Capsize LLC
 
 Building offline-first AI-powered apps, games, and creative tools. Specializing in NES-style games, 8-bit art, and open-source software for privacy-conscious users. Passionate about merging creativity with AI to build unique, immersive experiences. Exploring ways to make tech more personal, private, and accessible.
 
