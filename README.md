@@ -3,7 +3,7 @@
 **Principal Systems & AI Infrastructure Engineer · Founder, [Capsize LLC](https://capsize.online)**  
 Denver, CO · [joecurlee.com](https://joecurlee.com/?utm_source=github&utm_medium=profile&utm_campaign=readme) · [LinkedIn](https://www.linkedin.com/in/joe-curlee/) · [Bluesky](https://bsky.app/profile/joecurlee.com) · [ORCID](https://orcid.org/0009-0003-1541-1689) · [Sponsor](https://github.com/sponsors/w4ffl35)
 
-20 years shipping production backends, native C++23 software, local-first AI inference runtimes, and multi-agent developer tooling. Previously VP of Engineering at BRIO Systems (cut healthcare lab-transfer error rates from 20-30% to 1-2%), Lead Software Engineer at POWr, and Lead Front-End Engineer at Threadless.
+20 years shipping production backends, native C++23 software, local-first AI inference runtimes, and multi-agent developer tooling. Previously VP of Engineering at BRIO Systems and Lead Front-End Engineer at Threadless.
 
 ---
 
